@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Momo+Trust+Display&display=swap');
+
+/* Planner.css */
+
+/* Basic container styling */
+.planner-container {
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.planner-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.print-button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* --- FULLCALENDAR STYLING (Optional, for aesthetics) --- */
+
+/* Make the resource columns titles stand out */
+.fc-col-header-cell.fc-resource {
+    background-color: #e9ecef;
+    font-weight: bold;
+}
+
+/* --- REQUIRED PRINT STYLES (A4 Optimization) --- */
+
+@media print {
+    /* Set page properties (optional, often works by default) */
+    @page {
+        size: A4 landscape; /* Recommend landscape for wide calendar view */
+        margin: 10mm; 
+    }
+
+    /* 1. Hide non-essential UI elements (buttons, header) */
+    .planner-header,
+    .print-button,
+    .fc-toolbar-chunk:first-child, /* Hide 'prev,next today' buttons */
+    .fc-toolbar-chunk:last-child {
+        display: none !important;
+    }
+
+    /* 2. Ensure the calendar content flows and is visible */
+    .planner-container {
+        padding: 0;
+        margin: 0;
+        max-width: none;
+    }
+    
+    /* 3. Ensure full calendar height/width is used on the page */
+    .fc-view-harness {
+        height: auto !important; /* Override FullCalendar fixed height */
+        overflow: visible !important;
+    }
+    
+    .fc-scrollgrid {
+        height: auto !important;
+        overflow: visible !important;
+    }
+
+    /* Force text/colors to print clearly */
+    body {
+        -webkit-print-color-adjust: exact;
+        color-adjust: exact;
+    }
+}

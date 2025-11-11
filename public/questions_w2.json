@@ -1,0 +1,482 @@
+[
+  {
+    "type": "random_block",
+    "code": "intro",
+    "questions": [
+      {
+        "id": 1,
+        "type": "text",
+        "question": "In the space below, reflect and write about a time when using social media helped you improve yourself—for example, by gaining motivation to grow, or making positive changes in your life. Describe what happened and how it made you feel about yourself afterward.",
+        "code": "MUM_IMP"
+      },
+      {
+        "id": 2,
+        "type": "text",
+        "question": "In the space below, reflect and write about a time when using social media helped you feel better about yourself by comparing your situation to someone else’s—for example, seeing their situation made you feel better about yours, or recognizing positive aspects of your life. Describe what happened and how it made you feel about yourself afterward.",
+        "code": "MUM_ENH"
+      },
+      {
+        "id": 3,
+        "type": "text",
+        "question": "Please enter today's date below in the following format (MM.DD.YYYY)",
+        "code": "MUM_DATE"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question": "Next, please tell us what you hear in the video below:",
+    "video": "https://survey-videos.vercel.app/videos/dog.mp4",
+    "options": [
+      "A professor lecturing",
+      "A dog barking",
+      "A choir singing",
+      "A baby crying"
+    ],
+    "code": "ATTN_CHK"
+  },
+  {
+    "type": "heading",
+    "question": "videos arguemnt",
+    "description": "On the next page, you will have about 5-minutes to freely browse a variety of social media videos from real social media accounts. Please take the time to scroll and watch whatever videos you like. Once the 5 minutes are up you eill be automatically moved to the next part of the study.<br> Enjoy!",
+    "code": ""
+  },
+  {
+    "code": "videos",
+    "videos": [
+      "https://survey-videos.vercel.app/videos/video1.mp4",
+      "https://survey-videos.vercel.app/videos/video2.mp4",
+      "https://survey-videos.vercel.app/videos/video3.mp4",
+      "https://survey-videos.vercel.app/videos/video4.mp4",
+      "https://survey-videos.vercel.app/videos/video5.mp4",
+      "https://survey-videos.vercel.app/videos/video6.mp4",
+      "https://survey-videos.vercel.app/videos/video7.mp4",
+      "https://survey-videos.vercel.app/videos/video8.mp4",
+      "https://survey-videos.vercel.app/videos/video9.mp4",
+      "https://survey-videos.vercel.app/videos/video10.mp4",
+      "https://survey-videos.vercel.app/videos/video11.mp4",
+      "https://survey-videos.vercel.app/videos/video12.mp4",
+      "https://survey-videos.vercel.app/videos/video13.mp4",
+      "https://survey-videos.vercel.app/videos/video14.mp4",
+      "https://survey-videos.vercel.app/videos/video15.mp4",
+      "https://survey-videos.vercel.app/videos/video16.mp4"
+    ]
+  },
+  {
+    "type": "heading",
+    "question": "PANAS",
+    "description": "Next, we'd like to get an idea of how you are feeling emotionally. Below, please tell us to what extent you are feeling these emotions right now.",
+    "code": ""
+  },
+  {
+    "id": 8,
+    "code": "Emo_1",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Interested",
+    "question": "To what extent are you feeling 'Interested' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 9,
+    "code": "Emo_2",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Distressed",
+    "question": "To what extent are you feeling 'Distressed' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 10,
+    "code": "Emo_3",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Excited",
+    "question": "To what extent are you feeling 'Excited' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 11,
+    "code": "Emo_4",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Upset",
+    "question": "To what extent are you feeling 'Upset' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 12,
+    "code": "Emo_5",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Strong",
+    "question": "To what extent are you feeling 'Strong' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 13,
+    "code": "Emo_6",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Guilty",
+    "question": "To what extent are you feeling 'Guilty' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 14,
+    "code": "Emo_7",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Scared",
+    "question": "To what extent are you feeling 'Scared' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 15,
+    "code": "Emo_8",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Hostile",
+    "question": "To what extent are you feeling 'Hostile' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 16,
+    "code": "Emo_9",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Enthusiastic",
+    "question": "To what extent are you feeling 'Enthusiastic' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 17,
+    "code": "Emo_10",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Proud",
+    "question": "To what extent are you feeling 'Proud' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 18,
+    "code": "Emo_11",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Irritable",
+    "question": "To what extent are you feeling 'Irritable' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 19,
+    "code": "Emo_12",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Alert",
+    "question": "To what extent are you feeling 'Alert' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 20,
+    "code": "Emo_13",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Ashamed",
+    "question": "To what extent are you feeling 'Ashamed' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 21,
+    "code": "Emo_14",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Inspired",
+    "question": "To what extent are you feeling 'Inspired' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 22,
+    "code": "Emo_15",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Nervous",
+    "question": "To what extent are you feeling 'Nervous' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 23,
+    "code": "Emo_16",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Determined",
+    "question": "To what extent are you feeling 'Determined' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 24,
+    "code": "Emo_17",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Attentive",
+    "question": "To what extent are you feeling 'Attentive' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 25,
+    "code": "Emo_18",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Jittery",
+    "question": "To what extent are you feeling 'Jittery' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 26,
+    "code": "Emo_19",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Active",
+    "question": "To what extent are you feeling 'Active' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 27,
+    "code": "Emo_20",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Afraid",
+    "question": "To what extent are you feeling 'Afraid' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "type": "heading",
+    "question": "Race_Cent",
+    "description": "Almost done! Just a few more questions about your identity.",
+    "code": ""
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question": "Overall, being Black has very little to do with how I feel about myself.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ],
+    "code": "RC_1"
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question": "In general, being Black is an important part of my self-image.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ],
+    "code": "RC_2"
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question": "My destiny is tied to the destiny of other Black people.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ],
+    "code": "RC_3"
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question": "Being Black is unimportant to my sense of what kind of person I am.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ],
+    "code": "RC_4"
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question": "I have a strong sense of belonging to Black people.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ],
+    "code": "RC_5"
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question": "I have a strong attachment to other Black people.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ],
+    "code": "RC_6"
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question": "Being Black is an important reflection of who I am.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ],
+    "code": "RC_7"
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question": "Being Black is not a major factor in my social relationships.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ],
+    "code": "RC_8"
+  }
+]

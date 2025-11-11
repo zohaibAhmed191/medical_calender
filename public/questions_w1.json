@@ -1,0 +1,912 @@
+[
+  {
+    "type": "heading",
+    "question": "Demographics",
+    "description": "First, we'd like to ask you some questions about yourself."
+  },
+  {
+    "id": 1,
+    "code": "Gender",
+    "type": "mcq",
+    "question": "What is your gender?",
+    "options": [
+      "Male",
+      "Female",
+      "Non-binary / third gender",
+      "Prefer not to say",
+      "Other"
+    ]
+  },
+  {
+    "id": 2,
+    "code": "Race",
+    "type": "mcq",
+    "question": "What is your race?",
+    "options": [
+      "Asian",
+      "American Indian / Alaskan Native",
+      "Black or African American",
+      "White or Caucasian",
+      "Other (please specify)"
+    ]
+  },
+  {
+    "id": 3,
+    "code": "Generation",
+    "type": "mcq",
+    "question": "Based on the following criteria, to which generation group do you belong?",
+    "options": [
+      "Silent Generation (Born 1928-1945)",
+      "Baby Boomers (Born 1946-1964)",
+      "Generation X (Born 1965-1980)",
+      "Millennials (Born 1981-1996)",
+      "Generation Z (Born 1997-2012)"
+    ]
+  },
+  {
+    "id": 4,
+    "code": "Politics",
+    "type": "mcq",
+    "question": "Generally speaking, do you think of yourself as a:",
+    "options": [
+      "Democrat",
+      "Republican",
+      "Independent",
+      "Other (please specify)"
+    ]
+  },
+  {
+    "id": 5,
+    "code": "Conservatism",
+    "type": "mcq",
+    "question": "Where would you place yourself on this political scale?",
+    "options": [
+      "Extremely Liberal",
+      "Liberal",
+      "Slightly Liberal",
+      "Moderate; Middle of the Road",
+      "Slightly Conservative",
+      "Conservative",
+      "Extremely Conservative"
+    ]
+  },
+  {
+    "id": 6,
+    "code": "Education",
+    "type": "mcq",
+    "question": "What is the last grade you completed in school?",
+    "options": [
+      "Less than high school degree",
+      "High school graduate (high school diploma or equivalent including GED)",
+      "Some college but no degree",
+      "Associate degree in college (2-year)",
+      "Bachelor's degree in college (4-year)",
+      "Master's degree",
+      "Doctoral degree"
+    ]
+  },
+  {
+    "id": 7,
+    "code": "Income",
+    "type": "mcq",
+    "question": "Please indicate your total household income in the past 12 months.",
+    "options": [
+      "$24,000 or Less",
+      "$25,000 to $49,999",
+      "$50,000 to $74,999",
+      "$75,000 to $99,999",
+      "$100,000 to $149,999",
+      "$150,000 or more"
+    ]
+  },
+
+  {
+    "type": "heading",
+    "question": "PANAS",
+    "description": "Before we ask you about your social media engagement, we'd like to get an idea of how you are feeling emotionally."
+  },
+
+  {
+    "id": 8,
+    "code": "Emo_1",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Interested",
+    "question": "To what extent are you feeling 'Interested' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 9,
+    "code": "Emo_2",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Distressed",
+    "question": "To what extent are you feeling 'Distressed' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 10,
+    "code": "Emo_3",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Excited",
+    "question": "To what extent are you feeling 'Excited' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 11,
+    "code": "Emo_4",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Upset",
+    "question": "To what extent are you feeling 'Upset' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 12,
+    "code": "Emo_5",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Strong",
+    "question": "To what extent are you feeling 'Strong' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 13,
+    "code": "Emo_6",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Guilty",
+    "question": "To what extent are you feeling 'Guilty' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 14,
+    "code": "Emo_7",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Scared",
+    "question": "To what extent are you feeling 'Scared' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 15,
+    "code": "Emo_8",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Hostile",
+    "question": "To what extent are you feeling 'Hostile' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 16,
+    "code": "Emo_9",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Enthusiastic",
+    "question": "To what extent are you feeling 'Enthusiastic' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 17,
+    "code": "Emo_10",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Proud",
+    "question": "To what extent are you feeling 'Proud' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 18,
+    "code": "Emo_11",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Irritable",
+    "question": "To what extent are you feeling 'Irritable' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 19,
+    "code": "Emo_12",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Alert",
+    "question": "To what extent are you feeling 'Alert' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 20,
+    "code": "Emo_13",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Ashamed",
+    "question": "To what extent are you feeling 'Ashamed' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 21,
+    "code": "Emo_14",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Inspired",
+    "question": "To what extent are you feeling 'Inspired' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 22,
+    "code": "Emo_15",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Nervous",
+    "question": "To what extent are you feeling 'Nervous' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 23,
+    "code": "Emo_16",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Determined",
+    "question": "To what extent are you feeling 'Determined' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 24,
+    "code": "Emo_17",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Attentive",
+    "question": "To what extent are you feeling 'Attentive' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 25,
+    "code": "Emo_18",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Jittery",
+    "question": "To what extent are you feeling 'Jittery' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 26,
+    "code": "Emo_19",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Active",
+    "question": "To what extent are you feeling 'Active' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+  {
+    "id": 27,
+    "code": "Emo_20",
+    "type": "mcq",
+    "category": "PANAS",
+    "emotion": "Afraid",
+    "question": "To what extent are you feeling 'Afraid' right now?",
+    "options": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "Quite a bit",
+      "Extremely"
+    ]
+  },
+
+  {
+    "type": "heading",
+    "question": "SM_Eng",
+    "description": "When we say 'social media,' we are referring to platforms such as Instagram, Facebook, X (formally Twitter), and TikTok. <b>Remember, there are no right or wrong answers</b>. We are simply gathering information about YOUR social media experiences and preferences."
+  },
+
+  {
+    "id": 28,
+    "code": "SMEng_FB1",
+    "type": "mcq",
+    "question": "On average, how often do you <b>scroll</b> on Facebook?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 29,
+    "code": "SMEng_FB2",
+    "type": "mcq",
+    "question": "On average, how often do you <b>react</b> to Facebook posts?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 30,
+    "code": "SMEng_FB3",
+    "type": "mcq",
+    "question": "On average, how often do you <b>comment</b> on Facebook posts?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 31,
+    "code": "SMEng_FB4",
+    "type": "mcq",
+    "question": "On average, how often do you <b>post</b> on Facebook?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 32,
+    "code": "SMEng_FB5",
+    "type": "mcq",
+    "question": "On average, how often do you <b>share</b> Facebook posts with others through direct messages?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+
+  {
+    "id": 33,
+    "code": "SMEng_IG1",
+    "type": "mcq",
+    "question": "On average, how often do you <b>scroll</b> on Instagram?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 34,
+    "code": "SMEng_IG2",
+    "type": "mcq",
+    "question": "On average, how often do you <b>react</b> to Instagram posts?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 35,
+    "code": "SMEng_IG3",
+    "type": "mcq",
+    "question": "On average, how often do you <b>comment</b> on Instagram posts?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 36,
+    "code": "SMEng_IG4",
+    "type": "mcq",
+    "question": "On average, how often do you <b>post</b> on Instagram?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 37,
+    "code": "SMEng_IG5",
+    "type": "mcq",
+    "question": "On average, how often do you <b>share</b> Instagram posts with others through direct messages?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+
+  {
+    "id": 38,
+    "code": "SMEng_X1",
+    "type": "mcq",
+    "question": "On average, how often do you <b>scroll</b> on X (Twitter)?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 39,
+    "code": "SMEng_X2",
+    "type": "mcq",
+    "question": "On average, how often do you <b>react</b> to X (Twitter) posts?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 40,
+    "code": "SMEng_X3",
+    "type": "mcq",
+    "question": "On average, how often do you <b>comment</b> on X (Twitter) posts?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 41,
+    "code": "SMEng_X4",
+    "type": "mcq",
+    "question": "On average, how often do you <b>post</b> on X (Twitter)?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 42,
+    "code": "SMEng_X5",
+    "type": "mcq",
+    "question": "On average, how often do you <b>share</b> X (Twitter) posts with others through direct messages?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+
+  {
+    "id": 43,
+    "code": "SMEng_TT1",
+    "type": "mcq",
+    "question": "On average, how often do you <b>scroll</b> on TikTok?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 44,
+    "code": "SMEng_TT2",
+    "type": "mcq",
+    "question": "On average, how often do you <b>react</b> to TikTok posts?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 45,
+    "code": "SMEng_TT3",
+    "type": "mcq",
+    "question": "On average, how often do you <b>comment</b> on TikTok posts?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 46,
+    "code": "SMEng_TT4",
+    "type": "mcq",
+    "question": "On average, how often do you <b>post</b> on TikTok?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+  {
+    "id": 47,
+    "code": "SMEng_TT5",
+    "type": "mcq",
+    "question": "On average, how often do you <b>share</b> TikTok posts with others through direct messages?",
+    "options": [
+      "Never",
+      "Less than once a month",
+      "A few times a month",
+      "A few times a week",
+      "About once a day",
+      "Several times a day"
+    ]
+  },
+
+  {
+    "type": "heading",
+    "question": "Black_SME",
+    "description": "Now, just a few more questions about your social media engagement."
+  },
+  {
+    "id": 48,
+    "code": "Black_SME1",
+    "type": "mcq",
+    "question": "I follow a lot of social media accounts from other Black people.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {
+    "id": 49,
+    "code": "Black_SME2",
+    "type": "mcq",
+    "question": "I often engage (like, comment, share) with social media content centering Black people.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {
+    "id": 50,
+    "code": "Black_SME3",
+    "type": "mcq",
+    "question": "I have used hashtags on social media to highlight Black people or search for Black content. For example, #BlackLivesMatter, #BlackHistory, #BlackLove, #Melanin, #BlackExcellence.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {
+    "id": 51,
+    "code": "Black_SME4",
+    "type": "mcq",
+    "question": "At times, I post social media messages that resonate with other Black people.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+
+  {
+    "type": "heading",
+    "question": "Aff_BSME",
+    "description": "Think about the Black social media content you typically engage with (for example, posts, videos, or profiles you like, share, comment on, or follow). One the next few questions, please indicate how you feel about your engagement with Black social media overall."
+  },
+  {
+    "id": 52,
+    "code": "Aff_BSME1",
+    "type": "mcq",
+    "question": "The Black social media content I engage with makes me feel discouraged or frustrated.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {
+    "id": 53,
+    "code": "Aff_BSM2",
+    "type": "mcq",
+    "question": "The Black social media content I engage with does not affect my mood much either way.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {
+    "id": 54,
+    "code": "Aff_BSME3",
+    "type": "mcq",
+    "question": "The Black social media content I engage with makes me feel uplifted or inspired.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+
+  {
+    "type": "heading",
+    "question": "Race_Cent",
+    "description": "Finally, we have a few more questions about your identity."
+  },
+  {
+    "id": 55,
+    "code": "RC_1",
+    "type": "mcq",
+    "question": "Overall, being Black has very little to do with how I feel about myself.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {
+    "id": 56,
+    "code": "RC_2",
+    "type": "mcq",
+    "question": "In general, being Black is an important part of my self-image.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {
+    "id": 57,
+    "code": "RC_3",
+    "type": "mcq",
+    "question": "My destiny is tied to the destiny of other Black people.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {
+    "id": 58,
+    "code": "RC_4",
+    "type": "mcq",
+    "question": "Being Black is unimportant to my sense of what kind of person I am.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {
+    "id": 59,
+    "code": "RC_5",
+    "type": "mcq",
+    "question": "I have a strong sense of belonging to Black people.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {
+    "id": 60,
+    "code": "RC_6",
+    "type": "mcq",
+    "question": "I have a strong attachment to other Black people.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {
+    "id": 61,
+    "code": "RC_7",
+    "type": "mcq",
+    "question": "Being Black is an important reflection of who I am.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  },
+  {
+    "id": 62,
+    "code": "RC_8",
+    "type": "mcq",
+    "question": "Being Black is not a major factor in my social relationships.",
+    "options": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly Agree"
+    ]
+  }
+]
